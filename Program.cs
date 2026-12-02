@@ -19,7 +19,7 @@ class Program
         
         for (int i = 0; i < gameTitles.Length; i++)
         {
-            Console.WriteLine( gameTitles[i] + " - " + minutesPlayed[i]);
+            Console.WriteLine((i + 1) + ". " + gameTitles[i] + " - " + minutesPlayed[i].ToString() + "min played");
         }
     }   
 }
